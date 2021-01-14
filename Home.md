@@ -5,15 +5,9 @@
 <h2 align="center">John Shields - G00348436</h2>
 
 # Redesign Rationale
-My application redesigning made me realize I first had to change the Alpha class, meaning I had to change the other
-classes to redesign it completely. Starting with making a class called Omega, I took the methods from the classes
-Delta, Zeta, and Epsilon and put them into the Omega class. These methods had similar functions; therefore, it was
-unnecessary to have more than one class managing them. Having this done allowed me to alter the switch statement. I
-could now put all the days into one case. This makes it much more simplified. To make this all work, I then had to
-create an Interface called AlphaAndOmega. This Interface allows the implementation of the methods into the Omega Class. With this
-redesigning in place, I can now discard the classes Delta, Zeta, and Epsilon as Omega and AlphaAndOmega are now doing
-all their work for them. I have reduced the classes from 6 to 4 with one interface and one enumeration. This makes for a
-much more defined design.
+Beginning the redesign, first changes had to be made to the Alpha class, meaning the other classes need to change to redesign it completely. Starting with making a class called Omega, the methods from the classes Delta, Zeta, and Epsilon were taken and put into the Omega class. These methods had similar functions. Therefore, it was unnecessary to have more than one class managing them. Having this done allowed me to alter the switch statement. Now all the days could now be put into one case. This makes it much more simplified. To make this all work, an Interface called AlphaAndOmega was created. This Interface allows the implementation of the methods into the Omega Class. 
+
+With this redesigning in place, the classes Delta, Zeta, and Epsilon can be discarded as Omega and AlphaAndOmega are now doing all their work for them. The classes have been reduced from 6 to 4 with one interface and one enumeration. This redesign improves the original design of this application by using design patterns with some refactoring and simplifying.
 
 The following UML diagram shows a suite of classes in the redesign of the application:
 
